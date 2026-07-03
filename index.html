@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>PIN-P Ent- Premium Printing & Design Solutions</title>
+    <meta name="description" content="Professional printing press services, CV generation, and design solutions."/>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    
+    <!-- CV Generator Styles -->
+    <link rel="stylesheet" href="css/cv-generator.css"/>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+    
+    <link rel="stylesheet" href="css/main.css"/>
+    <link rel="stylesheet" href="css/theme.css"/>
+    <link rel="stylesheet" href="css/components.css"/>
+    <link rel="stylesheet" href="css/animations.css"/>
+    <link rel="stylesheet" href="css/responsive.css"/>
+    <link rel="stylesheet" href="css/results-checker.css"/>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png"/>
+    <link rel="apple-touch-icon" href="assets/images/favicon.png"/>
+</head>
+<body>
+
+    <!-- ========== LOADING SCREEN ========== -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <img src="assets/images/pinp-logo.png" alt="PIN-P ENTERPRISE" class="loading-logo-img"/>
+                <span class="loading-brand">PIN-P <span>Enterprise</span></span>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress" id="loadingProgress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" role="banner">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#home" class="brand-link">
+                    <img src="assets/images/pinp-logo.png" alt="PIN-P ENTERPRISE" class="logo-image"/>
+                    <span class="logo-text">PIN-P <span>Enterprise</span></span>
+                </a>
+            </div>
+
+            <nav class="nav" role="navigation" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html#home" class="active" data-section="home">Home</a></li>
+                    <li><a href="index.html#print-order" data-section="print-order">Print Order</a></li>
+                    <li><a href="index.html#cv-generator" data-section="cv-generator">CV Generator</a></li>
+                    <li><a href="index.html#results-checker" data-section="results-checker">Results Checker</a></li>
+                    <li><a href="index.html#appointment" data-section="appointment">Book Appointment</a></li>
+                    <li><a href="about/index.html" data-section="about">About</a></li>
+                </ul>
+            </nav>
+            
+    <!-- Mobile Menu Overlay -->
+    <div class="nav-overlay" id="navOverlay"></div>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-circle-half-stroke"></i>
+                </button>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== HOME SECTION ========== -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="hero-particles" id="particles"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa fa-print"></i>
+                    Premium Printing & Design
+                </div>
+                <h1 class="hero-title">
+                    Premium Printing &<br/>
+                    <span class="gradient-text">Design Solutions</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Transform your ideas into reality with our professional printing services,
+                    CV generation, and design solutions tailored for your success.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#print-order" class="btn btn-primary">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>Place Order</span>
+                    </a>
+                    <a href="#cv-generator" class="btn btn-secondary">
+                        <i class="fas fa-file-alt"></i>
+                        Generate CV
+                    </a>
+                    <a href="#appointment" class="btn btn-outline">
+                        <i class="fas fa-calendar-check"></i>
+                        Book Appointment
+                    </a>
+                    <a href="#results-checker" class="btn btn-outline">
+                        <i class="fas fa-search"></i>
+                        Check Results
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-illustration">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="floating-card card-4">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="hero-3d-container">
+                        <div class="hero-3d-box">
+                            <div class="hero-3d-face front"><i class="fas fa-print"></i></div>
+                            <div class="hero-3d-face back"><i class="fas fa-palette"></i></div>
+                            <div class="hero-3d-face right"><i class="fas fa-file-alt"></i></div>
+                            <div class="hero-3d-face left"><i class="fas fa-id-card"></i></div>
+                            <div class="hero-3d-face top"><i class="fas fa-star"></i></div>
+                            <div class="hero-3d-face bottom"><i class="fas fa-check"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- ========== STATISTICS SECTION ========== -->
+    <section class="statistics reveal">
+        <div class="container">
+            <div class="stats-grid stagger-children">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Projects Completed</div>
+                    <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="200">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                    <div class="stat-icon"><i class="fas fa-smile"></i></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Years Experience</div>
+                    <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">Customer Satisfaction</div>
+                    <div class="stat-icon"><i class="fas fa-chart-line"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES PREVIEW ========== -->
+    <section class="services reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-cogs"></i> Our Services</span>
+                <h2>What We Offer</h2>
+                <p>Comprehensive printing and design solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid stagger-children">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-tshirt"></i></div>
+                    <h3>T-Shirt Printing</h3>
+                    <p>High-quality custom t-shirt printing with vibrant colors and durable finishes</p>
+                    <a href="#print-order" class="service-link" onclick="event.preventDefault(); document.getElementById('print-order').scrollIntoView({behavior: 'smooth'});">
+                        Order Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-flag"></i></div>
+                    <h3>Banner Printing</h3>
+                    <p>Professional banners for events, businesses, and promotions</p>
+                    <a href="#print-order" class="service-link" onclick="event.preventDefault(); document.getElementById('print-order').scrollIntoView({behavior: 'smooth'});">
+                        Order Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+                    <h3>Flyer Design</h3>
+                    <p>Eye-catching flyers that grab attention and deliver your message effectively</p>
+                    <a href="#print-order" class="service-link" onclick="event.preventDefault(); document.getElementById('print-order').scrollIntoView({behavior: 'smooth'});">
+                        Order Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-poster"></i></div>
+                    <h3>Poster Printing</h3>
+                    <p>Stunning posters with premium quality printing and finishing options</p>
+                    <a href="#print-order" class="service-link" onclick="event.preventDefault(); document.getElementById('print-order').scrollIntoView({behavior: 'smooth'});">
+                        Order Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-id-card"></i></div>
+                    <h3>Business Cards</h3>
+                    <p>Professional business cards that make a lasting impression</p>
+                    <a href="#print-order" class="service-link" onclick="event.preventDefault(); document.getElementById('print-order').scrollIntoView({behavior: 'smooth'});">
+                        Order Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-book"></i></div>
+                    <h3>Book Printing</h3>
+                    <p>High-quality book printing for authors, publishers, and businesses</p>
+                    <a href="#print-order" class="service-link" onclick="event.preventDefault(); document.getElementById('print-order').scrollIntoView({behavior: 'smooth'});">
+                        Order Now <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section class="why-choose reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-check-circle"></i> Why Choose Us</span>
+                <h2>Why PIN-P Enterprise</h2>
+                <p>Discover what makes us the preferred choice for printing and design</p>
+            </div>
+            <div class="why-grid stagger-children">
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Fast Turnaround</h3>
+                    <p>Quick delivery without compromising on quality</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-gem"></i></div>
+                    <h3>High Quality Printing</h3>
+                    <p>Premium materials and state-of-the-art equipment</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-tag"></i></div>
+                    <h3>Affordable Pricing</h3>
+                    <p>Competitive rates with no hidden charges</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Reliable Delivery</h3>
+                    <p>On-time delivery with careful handling</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Professional Support</h3>
+                    <p>Expert guidance and dedicated customer service</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-microchip"></i></div>
+                    <h3>Modern Equipment</h3>
+                    <p>Latest technology for superior results</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-star"></i> Testimonials</span>
+                <h2>What Our Clients Say</h2>
+                <p>Real feedback from real clients</p>
+            </div>
+            <div class="testimonials-container">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <!-- Dynamic testimonials will be inserted here -->
+                </div>
+                <div class="testimonials-controls">
+                    <button class="testimonial-btn prev" id="prevTestimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonial-dots" id="testimonialDots"></div>
+                    <button class="testimonial-btn next" id="nextTestimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRINT ORDER SECTION ========== -->
+    <section class="print-order-section" id="print-order">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-shopping-cart"></i> Place Order</span>
+                <h2>Print Order Form</h2>
+                <p>Fill in the details below to place your printing order</p>
+            </div>
+
+            <div class="order-form-wrapper">
+                <form id="printOrderForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Full Name *</label>
+                            <input type="text" id="fullName" required placeholder="Enter full name"/>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-phone"></i> Phone Number *</label>
+                            <input type="tel" id="phone" required placeholder="e.g. 0551234567"/>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-cog"></i> Service Type *</label>
+                        <select id="service" required>
+                            <option value="">Select a service...</option>
+                            <option value="T-Shirt Printing">T-Shirt Printing</option>
+                            <option value="Banner Printing">Banner Printing</option>
+                            <option value="Flyer Printing">Flyer Printing</option>
+                            <option value="Poster Printing">Poster Printing</option>
+                            <option value="Business Cards">Business Cards</option>
+                            <option value="Book Printing">Book Printing</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-sort-numeric-up"></i> Quantity *</label>
+                            <input type="number" id="quantity" required min="1" placeholder="Enter quantity"/>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-file-upload"></i> File Upload</label>
+                            <input type="file" id="fileUpload" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx"/>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-align-left"></i> Description</label>
+                        <textarea id="description" rows="4" placeholder="Describe your order in detail..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-check-circle"></i>
+                        Submit Order
+                    </button>
+                </form>
+
+                <div id="orderConfirmation" style="display:none;">
+                    <div class="confirmation-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>Order Placed Successfully!</h3>
+                    <p>Your order reference: <strong id="orderRef"></strong></p>
+                    <button onclick="resetOrderForm()" class="btn btn-secondary">
+                        <i class="fas fa-plus"></i>
+                        Place Another Order
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- ========== CV GENERATOR SECTION ========== -->
+    <section class="cv-generator-section" id="cv-generator">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-file-alt"></i> CV Generator</span>
+                <h2>Professional CV Builder</h2>
+                <p>Create a professional CV that stands out</p>
+            </div>
+
+            <!-- CV Builder Layout -->
+            <div class="cv-builder-wrapper">
+                <!-- Form Side -->
+                <div class="cv-form-side">
+                    <form id="cvForm" class="cv-form">
+                        <!-- Personal Details -->
+                        <div class="cv-section-form">
+                            <div class="cv-section-header-form">
+                                <h3><i class="fas fa-user"></i> Personal Details</h3>
+                                <button type="button" class="section-toggle" data-target="personalDetails">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            <div class="cv-section-body" id="personalDetails">
+                                <div class="form-group">
+                                    <label>Full Name *</label>
+                                    <input type="text" id="cvFullName" placeholder="John Doe" required/>
+                                </div>
+                                <div class="form-group">
+                                    <label>Residential Address</label>
+                                    <input type="text" id="cvAddress" placeholder="123 Main Street, Accra, Ghana"/>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label>Phone Number</label>
+                                        <input type="tel" id="cvPhone" placeholder="+233 55 123 4567"/>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Email</label>
+                                        <input type="email" id="cvEmail" placeholder="john@example.com"/>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label>Marital Status</label>
+                                        <select id="cvMaritalStatus">
+                                            <option value="">Select...</option>
+                                            <option value="Single">Single</option>
+                                            <option value="Married">Married</option>
+                                            <option value="Divorced">Divorced</option>
+                                            <option value="Widowed">Widowed</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Date of Birth</label>
+                                        <input type="date" id="cvDob"/>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Nationality</label>
+                                    <input type="text" id="cvNationality" placeholder="Ghanaian"/>
+                                </div>
+                                <!-- Photo Upload -->
+                                <div class="photo-upload-section">
+                                    <label>Passport Photo</label>
+                                    <div class="photo-upload-wrapper">
+                                        <div class="photo-preview" id="photoPreview">
+                                            <i class="fas fa-camera"></i>
+                                            <span>Upload Photo</span>
+                                        </div>
+                                        <input type="file" id="cvPhoto" accept="image/jpeg,image/png,image/jpg"/>
+                                    </div>
+                                    <div class="photo-layout-options">
+                                        <span>Photo Position:</span>
+                                        <button type="button" class="layout-btn active" data-layout="beside">
+                                            <i class="fas fa-user-circle"></i> Beside Name
+                                        </button>
+                                        <button type="button" class="layout-btn" data-layout="above">
+                                            <i class="fas fa-user"></i> Above Name
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Personal Profile -->
+                        <div class="cv-section-form">
+                            <div class="cv-section-header-form">
+                                <h3><i class="fas fa-align-left"></i> Personal Profile</h3>
+                                <button type="button" class="section-toggle" data-target="personalProfile">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            <div class="cv-section-body" id="personalProfile">
+                                <div class="form-group">
+                                    <textarea id="cvProfile" rows="6" placeholder="A highly motivated and detail-oriented professional with [Number] years of experience in [Industry]. Possessing strong analytical skills and a commitment to professional excellence. Proven ability to work effectively within diverse Ghanaian corporate environments to drive organizational growth and efficiency."></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Education -->
+                        <div class="cv-section-form">
+                            <div class="cv-section-header-form">
+                                <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                                <button type="button" class="section-toggle" data-target="educationSection">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            <div class="cv-section-body" id="educationSection">
+                                <div id="educationEntries">
+                                    <!-- Dynamic education entries -->
+                                </div>
+                                <button type="button" class="btn-add-entry" id="addEducationBtn">
+                                    <i class="fas fa-plus"></i> Add Education
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Core Competencies -->
+                        <div class="cv-section-form">
+                            <div class="cv-section-header-form">
+                                <h3><i class="fas fa-tools"></i> Core Competencies</h3>
+                                <button type="button" class="section-toggle" data-target="competenciesSection">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            <div class="cv-section-body" id="competenciesSection">
+                                <div id="competencyEntries">
+                                    <!-- Dynamic competency entries -->
+                                </div>
+                                <button type="button" class="btn-add-entry" id="addCompetencyBtn">
+                                    <i class="fas fa-plus"></i> Add Skill Group
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Academic & Professional Appointments -->
+                        <div class="cv-section-form">
+                            <div class="cv-section-header-form">
+                                <h3><i class="fas fa-briefcase"></i> Academic & Professional Appointments</h3>
+                                <button type="button" class="section-toggle" data-target="appointmentsSection">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            <div class="cv-section-body" id="appointmentsSection">
+                                <div id="appointmentEntries">
+                                    <!-- Dynamic appointment entries -->
+                                </div>
+                                <button type="button" class="btn-add-entry" id="addAppointmentBtn">
+                                    <i class="fas fa-plus"></i> Add Appointment
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Work Experience -->
+                        <div class="cv-section-form">
+                            <div class="cv-section-header-form">
+                                <h3><i class="fas fa-building"></i> Work Experience</h3>
+                                <button type="button" class="section-toggle" data-target="workExperienceSection">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            <div class="cv-section-body" id="workExperienceSection">
+                                <div id="workExperienceEntries">
+                                    <!-- Dynamic work experience entries -->
+                                </div>
+                                <button type="button" class="btn-add-entry" id="addWorkExperienceBtn">
+                                    <i class="fas fa-plus"></i> Add Work Experience
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Professional Memberships & Certifications -->
+                        <div class="cv-section-form">
+                            <div class="cv-section-header-form">
+                                <h3><i class="fas fa-certificate"></i> Professional Memberships & Certifications</h3>
+                                <button type="button" class="section-toggle" data-target="membershipsSection">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            <div class="cv-section-body" id="membershipsSection">
+                                <div id="membershipEntries">
+                                    <!-- Dynamic membership entries -->
+                                </div>
+                                <button type="button" class="btn-add-entry" id="addMembershipBtn">
+                                    <i class="fas fa-plus"></i> Add Membership
+                                </button>
+                                <div id="certificationEntries">
+                                    <!-- Dynamic certification entries will be inserted here -->
+                                </div>
+                                <button type="button" class="btn-add-entry" id="addCertificationBtn">
+                                    <i class="fas fa-plus"></i> Add Certification
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- References -->
+                        <div class="cv-section-form">
+                            <div class="cv-section-header-form">
+                                <h3><i class="fas fa-address-book"></i> References</h3>
+                                <button type="button" class="section-toggle" data-target="referencesSection">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            <div class="cv-section-body" id="referencesSection">
+                                <div id="referenceEntries">
+                                    <!-- Dynamic reference entries -->
+                                </div>
+                                <button type="button" class="btn-add-entry" id="addReferenceBtn">
+                                    <i class="fas fa-plus"></i> Add Reference
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Custom Sections -->
+                        <div class="cv-section-form">
+                            <div class="cv-section-header-form">
+                                <h3><i class="fas fa-plus-circle"></i> Custom Sections</h3>
+                                <button type="button" class="section-toggle" data-target="customSections">
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            <div class="cv-section-body" id="customSections">
+                                <div id="customSectionsEntries">
+                                    <!-- Dynamic custom sections -->
+                                </div>
+                                <button type="button" class="btn-add-entry" id="addCustomSectionBtn">
+                                    <i class="fas fa-plus"></i> Add Custom Section
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="cv-form-actions">
+                            <button type="button" class="btn btn-secondary" id="saveDraftBtn">
+                                <i class="fas fa-save"></i> Save Draft
+                            </button>
+                            <button type="button" class="btn btn-primary" id="generateFreePDFBtn">
+                                <i class="fas fa-file-pdf"></i> Generate Free PDF
+                            </button>
+                            <button type="button" class="btn btn-success" id="generatePremiumPDFBtn">
+                                <i class="fas fa-star"></i> Generate Premium PDF
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Preview Side -->
+                <div class="cv-preview-side" id="cvPreviewSide">
+                    <div class="cv-preview-container">
+                        <div class="cv-preview-header">
+                            <h3>Live Preview</h3>
+                            <span class="preview-badge">Auto-updates</span>
+                        </div>
+                        <div class="cv-preview-scroll" id="cvPreviewScroll">
+                            <div class="cv-document" id="cvDocument">
+                                <!-- CV content will be rendered here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- ========== RESULTS CHECKER SECTION ========== -->
+    <section class="results-checker-section" id="results-checker">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header reveal">
+                <span class="section-tag"><i class="fas fa-search"></i> Results Checker</span>
+                <h2 class="results-title">RESULTS CHECKER</h2>
+                <p class="results-subtitle">Purchase result checkers, verify examination results, retrieve vouchers, and access official examination portals.</p>
+            </div>
+
+            <!-- Buy Checkers Row -->
+            <div class="results-grid">
+                <!-- Buy Checkers Card -->
+                <div class="results-card glass-card reveal" data-delay="0">
+                    <div class="results-card-header">
+                        <div class="results-card-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>Buy WASSCE & BECE Result Checkers</h3>
+                    </div>
+                    <div class="results-card-body">
+                        <p class="results-card-description">
+                            Pay automatically with Mobile Money and receive your voucher instantly via SMS or email. 
+                            You can also dial: <strong>*714*123#</strong> and enter Agent Code: <strong>913</strong> to purchase quickly.
+                        </p>
+                        <div class="results-button-group">
+                            <button class="btn btn-primary results-btn" data-type="bece">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>BUY BECE CHECKER</span>
+                                <span class="btn-shimmer"></span>
+                            </button>
+                            <button class="btn btn-primary results-btn" data-type="wassce">
+                                <i class="fas fa-certificate"></i>
+                                <span>BUY WASSCE CHECKER</span>
+                                <span class="btn-shimmer"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Check Results Card -->
+                <div class="results-card glass-card reveal" data-delay="100">
+                    <div class="results-card-header">
+                        <div class="results-card-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3>Check BECE, WASSCE & SHS Placement Results Instantly</h3>
+                    </div>
+                    <div class="results-card-body">
+                        <p class="results-card-description">
+                            Pay automatically with Mobile Money and receive your result instantly via SMS and a PDF result link. 
+                            You can also dial: <strong>*714*123#</strong> and enter Agent Code: <strong>913</strong> to check.
+                        </p>
+                        <div class="results-grid-2x2">
+                            <button class="btn btn-secondary results-btn-small" data-type="bece-result">
+                                <i class="fas fa-user-graduate"></i>
+                                <span>CHECK BECE RESULT</span>
+                            </button>
+                            <button class="btn btn-secondary results-btn-small" data-type="wassce-school">
+                                <i class="fas fa-school"></i>
+                                <span>CHECK WASSCE (SCHOOL)</span>
+                            </button>
+                            <button class="btn btn-secondary results-btn-small" data-type="wassce-private">
+                                <i class="fas fa-user-edit"></i>
+                                <span>CHECK WASSCE (PRIVATE)</span>
+                            </button>
+                            <button class="btn btn-secondary results-btn-small" data-type="placement">
+                                <i class="fas fa-map-signs"></i>
+                                <span>CHECK SHS PLACEMENT</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Support Row -->
+            <div class="results-support-grid">
+                <!-- Retrieve Checker Card -->
+                <div class="results-support-card glass-card reveal" data-delay="200">
+                    <div class="results-card-header">
+                        <div class="results-card-icon support-icon">
+                            <i class="fas fa-life-ring"></i>
+                        </div>
+                        <h3>Retrieve Purchased Checker</h3>
+                    </div>
+                    <div class="results-card-body">
+                        <p class="results-card-description">
+                            Didn't receive your checker after successful payment?
+                        </p>
+                        <button class="btn btn-primary results-btn-support" data-type="retrieve">
+                            <i class="fas fa-undo-alt"></i>
+                            <span>CLICK HERE TO RETRIEVE</span>
+                        </button>
+                        <div class="support-contact">
+                            <span class="support-label">Contact Support:</span>
+                            <div class="support-contact-icons">
+                                <a href="tel:+233201545895" class="contact-icon phone-icon" title="Call Support">
+                                    <i class="fas fa-phone"></i>
+                                    <span>0201545895</span>
+                                </a>
+                                <a href="https://wa.me/233201545895" target="_blank" class="contact-icon whatsapp-icon" title="WhatsApp Support">
+                                    <i class="fab fa-whatsapp"></i>
+                                    <span>WhatsApp</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Official Websites Card -->
+                <div class="results-support-card glass-card reveal" data-delay="300">
+                    <div class="results-card-header">
+                        <div class="results-card-icon external-icon">
+                            <i class="fas fa-external-link-alt"></i>
+                        </div>
+                        <h3>Official Results Websites</h3>
+                    </div>
+                    <div class="results-card-body">
+                        <div class="external-links">
+                            <!-- BECE Official Website -->
+                            <a href="https://waecgh.org/home/bece-school/" target="_blank" class="external-link" rel="noopener noreferrer">
+                                <div class="external-link-content">
+                                    <i class="fas fa-external-link-square-alt"></i>
+                                    <div>
+                                        <span class="external-link-title">BECE Results Website</span>
+                                        <span class="external-link-sub">Check BECE results online</span>
+                                    </div>
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                            </a>
+                            <!-- WASSCE Official Website -->
+                            <a href="https://waecgh.org/" target="_blank" class="external-link" rel="noopener noreferrer">
+                                <div class="external-link-content">
+                                    <i class="fas fa-external-link-square-alt"></i>
+                                    <div>
+                                        <span class="external-link-title">WASSCE Results Website</span>
+                                        <span class="external-link-sub">School & Private candidates</span>
+                                    </div>
+                                    <i class="fas fa-arrow-right"></i>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Decorative Elements -->
+            <div class="results-decorations">
+                <div class="decoration-circle circle-1"></div>
+                <div class="decoration-circle circle-2"></div>
+                <div class="decoration-circle circle-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== APPOINTMENT SECTION ========== -->
+    <section class="appointment-section" id="appointment">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-calendar-check"></i> Book Appointment</span>
+                <h2>Schedule an Appointment</h2>
+                <p>Book a consultation for your printing needs</p>
+            </div>
+            <div class="appointment-wrapper">
+                <form id="appointmentForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Full Name *</label>
+                            <input type="text" id="appName" required placeholder="Enter your name"/>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-phone"></i> Phone Number *</label>
+                            <input type="tel" id="appPhone" required placeholder="0551234567"/>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-cog"></i> Service *</label>
+                        <select id="appService" required>
+                            <option value="">Select a service...</option>
+                            <option value="Printing">Printing</option>
+                            <option value="Photocopying">Photocopying</option>
+                            <option value="Book Binding">Book Binding</option>
+                            <option value="Lamination">Lamination</option>
+                            <option value="Banner Printing">Banner Printing</option>
+                            <option value="Poster Printing">Poster Printing</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-calendar"></i> Date *</label>
+                            <input type="date" id="appDate" required/>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-clock"></i> Time *</label>
+                            <input type="time" id="appTime" required/>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-calendar-plus"></i>
+                        Book Appointment
+                    </button>
+                </form>
+                <div id="appointmentConfirmation" style="display:none;text-align:center;padding:40px;">
+                    <div class="confirmation-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>Appointment Booked!</h3>
+                    <p>We'll contact you shortly to confirm your appointment.</p>
+                    <button onclick="resetAppointmentForm()" class="btn btn-secondary">
+                        <i class="fas fa-plus"></i>
+                        Book Another
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA SECTION ========== -->
+    <section class="cta reveal">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Get Started?</h2>
+                <p>Let's bring your ideas to life with our premium printing services</p>
+                <div class="cta-buttons">
+                    <a href="#print-order" class="btn btn-primary">
+                        <i class="fas fa-shopping-cart"></i>
+                        Place Order Now
+                    </a>
+                    <a href="#appointment" class="btn btn-outline-light">
+                        <i class="fas fa-calendar-check"></i>
+                        Book Appointment
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-brand">
+                        <img src="assets/images/pinp-logo.png" alt="PIN-P ENTERPRISE" class="footer-logo-img"/>
+                        <span class="footer-brand-text">PIN-P <span>Enterprise</span></span>
+                    </div>
+                    <p>Premium printing and design solutions for all your needs.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#print-order">Print Order</a></li>
+                        <li><a href="index.html#cv-generator">CV Generator</a></li>
+                        <li><a href="index.html#results-checker">Results Checker</a></li>
+                        <li><a href="index.html#appointment">Book Appointment</a></li>
+                        <li><a href="about/index.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +233 55 123 4567</li>
+                        <li><i class="fas fa-mobile-alt"></i> +233 20 987 6543</li>
+                        <li><i class="fas fa-envelope"></i> info@pinpenterprise.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Accra, Ghana</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PIN-P ENTERPRISE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SCRIPTS ========== -->
+    <script src="js/theme.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/counters.js"></script>
+    <script src="js/testimonials.js"></script>
+    <script src="js/scripts.js"></script>
+    <script src="js/cv-generator.js"></script>
+    <script src="js/results-checker.js"></script>
+    <script src="js/validation.js"></script>
+
+</body>
+</html>
